@@ -1,0 +1,23 @@
+# Render Blueprint —— 同频 TONGPIN
+# 用法：代码推到 GitHub 后，在 Render 里 New → Blueprint，选中该仓库即可。
+#
+# 默认是免费实例（plan: free）：
+#   - 不需要信用卡
+#   - 15 分钟无访问会休眠，下次访问冷启动约 30–60 秒
+#   - 磁盘是临时的，重启会回到 seed/ 里的演示数据
+# 需要"重启不丢新数据"时，把 plan 改成 starter，并取消下面 disk 段的注释（付费）。
+services:
+  - type: web
+    name: tongpin
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/bootstrap
+    envVars:
+      - key: NODE_ENV
+        value: production
+    # disk:
+    #   name: tongpin-data
+    #   mountPath: /app/data
+    #   sizeGB: 1

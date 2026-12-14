@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同频 TONGPIN · 多城实时分享</title>
+<meta name="description" content="同频是一个让照片、影像与文字，在多座城市之间即时流动的分享社区。">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23D2542B'/%3E%3Ccircle cx='16' cy='16' r='7.5' fill='none' stroke='%23F4F1EA' stroke-width='1.8'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23F4F1EA'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.2S4.6 15.7 4.6 10.4A4.4 4.4 0 0 1 12 7.2a4.4 4.4 0 0 1 7.4 3.2c0 5.3-7.4 9.8-7.4 9.8Z"/></symbol>
+    <symbol id="i-comment" viewBox="0 0 24 24"><path d="M20.5 11.8a7.9 7.9 0 0 1-7.9 7.9H9l-4.5 3v-6.1a7.9 7.9 0 0 1-1-3.8 7.9 7.9 0 0 1 7.9-7.9h1.2a7.9 7.9 0 0 1 7.9 6.9Z"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 4.5h11v16l-5.5-3.8-5.5 3.8z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15.5V4m0 0L8.2 7.8M12 4l3.8 3.8M5 13.5v5.2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5.2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.4 19 12 8.5 18.6z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.4A8.6 8.6 0 0 1 9.6 4 8.6 8.6 0 1 0 20 14.4Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s6.8-6.2 6.8-11.1a6.8 6.8 0 0 0-13.6 0C5.2 14.8 12 21 12 21Z"/><circle cx="12" cy="9.9" r="2.4"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.2 6.2l11.6 11.6M17.8 6.2 6.2 17.8"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.2" y="4.4" width="17.6" height="15.2" rx="2.4"/><circle cx="8.6" cy="9.6" r="1.6"/><path d="m20.8 15.4-4.9-4.6-6.6 6.4"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6.2" width="12.4" height="11.6" rx="2.4"/><path d="m15.4 10.6 5.4-3.2v9.2l-5.4-3.2z"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 7.5h14M5 12h14M5 16.5h8.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.6 4.9 4.9L19.5 6.8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.8 12h14.4m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16.5V4.5m0 0L7.6 8.9M12 4.5l4.4 4.4M5 19.5h14"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3.4 1.9 5.5 5.5 1.9-5.5 1.9L12 18.2l-1.9-5.5L4.6 10.8l5.5-1.9z"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 21c3.6 0 6.2-2.5 6.2-5.9 0-4.6-5.2-6.6-4.3-11.1-3 .6-5.2 3.2-5.2 5.7 0 1.3.5 2.1 1 2.7-1.7.2-3-1.2-3-3.2-1.2 1.4-1.9 3.2-1.9 5.1C4.8 18 7.8 21 12 21Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9.4" cy="8.6" r="3.4"/><path d="M3.2 20c.5-3.3 3.1-5.4 6.2-5.4s5.7 2.1 6.2 5.4"/><path d="M16.2 5.6a3.2 3.2 0 0 1 0 6.2M17.6 14.9c2 .6 3.5 2.4 3.8 5.1"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.4 2"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.8 10.6 12 3.8l8.2 6.8v8.6a1 1 0 0 1-1 1h-4.6v-5.4H9.4v5.4H4.8a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-forum" viewBox="0 0 24 24"><path d="M8.6 4.2h8.2a3.4 3.4 0 0 1 3.4 3.4v4.6a3.4 3.4 0 0 1-3.4 3.4h-.6l-3 2.6v-2.6H8.6A3.4 3.4 0 0 1 5.2 12V7.6a3.4 3.4 0 0 1 3.4-3.4Z"/><path d="M5.2 9.2H4.4A2.4 2.4 0 0 0 2 11.6v3.8a2.4 2.4 0 0 0 2.4 2.4h.8v2.4l2.6-2.4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.2" r="3.9"/><path d="M4.6 20.2c.7-4 3.8-6.4 7.4-6.4s6.7 2.4 7.4 6.4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9.6a6 6 0 1 0-12 0c0 5-2 6.4-2 6.4h16s-2-1.4-2-6.4Z"/><path d="M10.2 19.2a2 2 0 0 0 3.6 0"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.6 12S6 5.8 12 5.8 21.4 12 21.4 12 18 18.2 12 18.2 2.6 12 2.6 12Z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7.5h6.5M15.5 7.5H20M4 16.5h4M13 16.5h7"/><circle cx="13" cy="7.5" r="2.2"/><circle cx="10.5" cy="16.5" r="2.2"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M14.5 4.5H6.5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h8"/><path d="M16.5 12H9m7.5 0-3-3m3 3-3 3"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4.4 8.4h3l1.4-2.2h6.4l1.4 2.2h3a1 1 0 0 1 1 1v8.4a1 1 0 0 1-1 1H4.4a1 1 0 0 1-1-1V9.4a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13.4" r="3.1"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3.6a8.4 8.4 0 0 0 0 16.8c1.3 0 1.9-.9 1.9-1.9 0-1.5 1-2.3 2.3-2.3h1.6a2.6 2.6 0 0 0 2.6-2.6C20.4 7 16.6 3.6 12 3.6Z"/><circle cx="8.2" cy="9" r="1"/><circle cx="12" cy="7.2" r="1"/><circle cx="15.6" cy="9.2" r="1"/><circle cx="7.6" cy="13.2" r="1"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </defs>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ================= 侧边导航 ================= -->
+<aside class="sidebar">
+  <a class="brand" href="#/home" aria-label="同频首页">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="9.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="14" r="3.1" fill="currentColor"/><circle cx="14" cy="4.8" r="1.7" fill="currentColor"/></svg>
+    </span>
+    <span class="brand-name">同频</span>
+  </a>
+
+  <nav class="side-nav" aria-label="主导航">
+    <a class="side-link" href="#/home" data-route="home">
+      <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>主页</span>
+    </a>
+    <a class="side-link" href="#/forum" data-route="forum">
+      <svg class="icon" aria-hidden="true"><use href="#i-forum"/></svg><span>论坛</span>
+    </a>
+    <a class="side-link" href="#/me" data-route="me">
+      <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>我的</span>
+      <b class="side-dot" id="msgDot" hidden></b>
+    </a>
+  </nav>
+
+  <button class="side-publish" data-upload>
+    <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>发布</span>
+  </button>
+
+  <div class="side-foot">
+    <button class="side-theme" id="themeBtn" aria-label="切换主题">
+      <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      <span id="themeLabel">深色模式</span>
+    </button>
+    <a class="side-user" href="#/me" id="sideUser"></a>
+  </div>
+</aside>
+
+<!-- ================= 内容区 ================= -->
+<main class="main">
+
+  <!-- ---------------- 主页 ---------------- -->
+  <section class="view" id="view-home">
+    <header class="bar">
+      <a class="bar-brand" href="#/home" aria-label="同频首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28"><circle cx="14" cy="14" r="9.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="14" cy="14" r="3.1" fill="currentColor"/><circle cx="14" cy="4.8" r="1.7" fill="currentColor"/></svg>
+        </span>
+      </a>
+      <label class="search bar-search">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="homeSearch" type="search" placeholder="搜索此刻、城市或话题" aria-label="搜索内容" autocomplete="off">
+        <button type="button" class="search-clear" data-clear search hidden aria-label="清空搜索">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </label>
+      <span class="bar-live" id="barStats"><i aria-hidden="true"></i>正在加载…</span>
+    </header>
+
+    <div class="home-wrap">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse" aria-hidden="true"></span><span id="eyebrowText">实时共享</span></p>
+          <h1>把此刻，<br>分享给同频的人。</h1>
+          <p class="lede">照片、影像与只言片语，从你所在的城市出发，落在另一个人的屏幕上。不追热点，只分享真实发生的一瞬。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" data-upload>
+              <svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>上传此刻
+            </button>
+            <a class="btn btn-ghost btn-lg" href="#/forum">去论坛逛逛
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>今日分享</dt><dd id="statToday">0</dd></div>
+            <div><dt>分享的人</dt><dd id="statPeople">0</dd></div>
+            <div><dt>覆盖城市</dt><dd id="statCities">0</dd></div>
+          </dl>
+        </div>
+
+        <aside class="live-card" aria-label="最新分享">
+          <header class="live-head">
+            <span class="live-dot" aria-hidden="true"></span>
+            <h2>最新分享</h2>
+            <span class="live-tag">NEW</span>
+          </header>
+          <ul class="live-list" id="latestList"></ul>
+          <footer class="live-foot" id="latestFoot">
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>等待第一条分享
+          </footer>
+        </aside>
+      </section>
+
+      <div class="home-grid">
+        <section class="feed-col" id="feed">
+          <div class="feed-head">
+            <div class="feed-title">
+              <h2 id="feedTitle">广场</h2>
+              <p id="feedSub">全部城市 · 实时更新</p>
+            </div>
+            <div class="chips" role="group" aria-label="内容类型筛选">
+              <button class="chip is-active" data-type="all">全部</button>
+              <button class="chip" data-type="photo">照片</button>
+              <button class="chip" data-type="video">视频</button>
+              <button class="chip" data-type="text">文字</button>
+            </div>
+            <button class="sort-btn" id="sortBtn" aria-label="切换排序">
+              <span id="sortLabel">最新</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+            </button>
+          </div>
+
+          <div class="city-pills" id="cityPills" role="group" aria-label="城市筛选"></div>
+
+          <div class="feed" id="feedGrid"></div>
+
+          <div class="empty" id="empty" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <p>这里还很安静</p>
+            <span>换一个城市或关键词试试，也可以成为第一个分享的人。</span>
+            <button class="btn btn-primary" data-upload>上传此刻</button>
+          </div>
+
+          <p class="feed-end" id="feedEnd">— 今天就看到这里 —</p>
+        </section>
+
+        <aside class="home-rail">
+          <section class="panel">
+            <div class="panel-head">
+              <h3>分享者</h3>
+              <span class="pill" id="peopleCount">0 位</span>
+            </div>
+            <ul class="people" id="peopleList"></ul>
+            <p class="small muted">他们来自不同的城市，记录各自的此刻。</p>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head"><h3>热门话题</h3><svg class="icon muted" aria-hidden="true"><use href="#i-fire"/></svg></div>
+            <ol class="rank" id="rankList"></ol>
+          </section>
+
+          <section class="panel panel-soft">
+            <div class="note-row">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <p id="cityNote">你在 <b>杭州</b>，今天已有 <b>128</b> 位同城的人分享过内容。</p>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- 论坛 ---------------- -->
+  <section class="view" id="view-forum" hidden>
+    <header class="bar forum-bar">
+      <label class="search bar-search">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="forumSearch" type="search" placeholder="搜索论坛里的分享、城市或话题" aria-label="搜索论坛" autocomplete="off">
+        <button type="button" class="search-clear" data-clear search hidden aria-label="清空搜索">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </label>
+    </header>
+
+    <div class="forum-wrap">
+      <div class="forum-head">
+        <h1>论坛</h1>
+        <p id="forumCount">全部讨论 · 10 条</p>
+      </div>
+      <div class="forum-list" id="forumList"></div>
+      <div class="empty" id="forumEmpty" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <p>没有找到相关内容</p>
+        <span>换个关键词再试试。</span>
+      </div>
+      <p class="feed-end">— 到底了 —</p>
+    </div>
+  </section>
+
+  <!-- ---------------- 我的 ---------------- -->
+  <section class="view" id="view-me" hidden>
+    <header class="bar">
+      <h1 class="bar-title">我的</h1>
+      <span class="bar-live" id="meStatus"></span>
+    </header>
+    <div class="me-wrap" id="meRoot"></div>
+  </section>
+
+</main>
+
+<!-- ================= 移动端导航 ================= -->
+<nav class="mobile-nav" aria-label="移动端导航">
+  <a class="mnav" href="#/home" data-route="home">
+    <svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>主页</span>
+  </a>
+  <a class="mnav" href="#/forum" data-route="forum">
+    <svg class="icon" aria-hidden="true"><use href="#i-forum"/></svg><span>论坛</span>
+  </a>
+  <a class="mnav" href="#/me" data-route="me">
+    <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>我的</span>
+    <b class="mnav-dot" id="msgDotMobile" hidden></b>
+  </a>
+  <button class="mnav-publish" data-upload aria-label="发布">
+    <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+  </button>
+</nav>
+
+<!-- ================= 上传弹窗 ================= -->
+<div class="modal" id="uploadModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card upload-card" role="dialog" aria-modal="true" aria-labelledby="uploadTitle">
+    <header class="modal-head">
+      <div>
+        <h2 id="uploadTitle">上传此刻</h2>
+        <p class="small muted">选择内容类型，填写一点说明，然后发布。</p>
+      </div>
+      <button class="icon-btn" data-close aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="内容类型">
+      <button class="tab is-active" data-tab="photo" role="tab" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>照片</button>
+      <button class="tab" data-tab="video" role="tab" aria-selected="false"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>视频</button>
+      <button class="tab" data-tab="text" role="tab" aria-selected="false"><svg class="icon" aria-hidden="true"><use href="#i-text"/></svg>文字</button>
+    </div>
+
+    <div class="modal-body">
+      <div class="dropzone" id="dropzone">
+        <input id="fileInput" type="file" accept="image/*,video/*" multiple hidden>
+        <svg class="icon dz-icon" aria-hidden="true"><use href="#i-upload"/></svg>
+        <p><b>点击选择</b>，或把文件拖到这里</p>
+        <span id="dzHint">支持 JPG / PNG / WebP / MP4，一次最多 9 个</span>
+      </div>
+      <div class="previews" id="previews"></div>
+
+      <label class="field">
+        <span class="field-label">说点什么 <em id="charCount">0 / 120</em></span>
+        <textarea id="captionInput" rows="3" maxlength="120" placeholder="写下此刻的心情、地点或一个小故事……"></textarea>
+      </label>
+
+      <div class="field-row">
+        <label class="field">
+          <span class="field-label">所在城市</span>
+          <select id="citySelect"></select>
+        </label>
+        <label class="field">
+          <span class="field-label">谁可以看</span>
+          <select id="visibleSelect">
+            <option>所有人</option>
+            <option>仅关注我的人</option>
+            <option>仅自己可见</option>
+          </select>
+        </label>
+      </div>
+
+      <label class="field">
+        <span class="field-label">话题 <em>用空格分隔，最多 3 个</em></span>
+        <input id="tagsInput" type="text" placeholder="例如：山野来信 慢生活" autocomplete="off">
+      </label>
+    </div>
+
+    <footer class="modal-foot">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="publishBtn">
+        <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>发布
+      </button>
+    </footer>
+  </div>
+</div>
+
+<!-- ================= 详情弹窗 ================= -->
+<div class="modal" id="detailModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card detail-card" role="dialog" aria-modal="true" aria-label="内容详情">
+    <button class="icon-btn detail-close" data-close aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="detail" id="detailBody"></div>
+  </div>
+</div>
+
+<!-- ================= 登录提示 ================= -->
+<div class="modal" id="loginPromptModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card prompt-card" role="dialog" aria-modal="true" aria-label="需要登录">
+    <div class="prompt-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
+    <h2>登录后即可发布</h2>
+    <p class="small muted">登录可以保存你的分享记录、查看浏览与互动消息，也能自定义页面色调。</p>
+    <div class="prompt-actions">
+      <button class="btn btn-ghost" data-close>先逛逛</button>
+      <button class="btn btn-primary" data-login-go>去登录</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 头像弹窗 ================= -->
+<div class="modal" id="avatarModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card avatar-card" role="dialog" aria-modal="true" aria-labelledby="avatarTitle">
+    <header class="modal-head">
+      <h2 id="avatarTitle">更换头像</h2>
+      <button class="icon-btn" data-close aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+    <div class="modal-body">
+      <div class="avatar-preview" id="avatarPreview"></div>
+      <div class="avatar-actions">
+        <button class="btn btn-primary" data-pick-avatar>
+          <svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg>上传图片
+        </button>
+        <button class="btn btn-ghost" data-random-avatar>换个颜色</button>
+      </div>
+      <input type="file" id="avatarInput" accept="image/*" hidden>
+      <p class="small muted" style="margin-top:14px">建议使用正方形图片，会自动裁切为圆形头像；仅保存在你的浏览器中。</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
